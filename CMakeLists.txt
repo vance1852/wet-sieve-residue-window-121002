@@ -7,3 +7,5 @@ add_test(NAME specimen_1 COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/scre
 add_test(NAME specimen_2 COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/screen/entry_tail.csv")
 add_test(NAME continuing_1 COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/response_pair/early_return.csv")
 add_test(NAME continuing_2 COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/response_pair/late_return.csv")
+add_test(NAME entrained_near COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/lateral/entrained_near.csv")
+add_test(NAME entrained_far COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/lateral/entrained_far.csv")

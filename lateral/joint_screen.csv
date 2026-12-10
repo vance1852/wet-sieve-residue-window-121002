@@ -1,0 +1,3 @@
+route,aperture_from,aperture_until,y_from_m,y_until_m,min_fresh_grade,max_mix,hardware_open_s
+discharge_left,0.42,1.35,0.08,0.25,0.71,0.11,3.8
+discharge_right,0.62,1.56,0.35,0.52,0.71,0.11,3.8

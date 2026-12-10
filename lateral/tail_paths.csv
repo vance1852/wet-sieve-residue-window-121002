@@ -1,0 +1,3 @@
+intake,residue_store,ready_s,switch_s,area_loss_fraction,work_order
+left,pool-east,1.3,0.38,0.13,screen-A
+right,pool-west,1.1,0.63,0.16,screen-B
