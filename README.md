@@ -6,3 +6,6 @@
 
 
 原始参考记录可在 Linux x86-64 上用 C++17 和 CMake 3.16 或更新版本检查。依次运行 `cmake -S . -B build`、`cmake --build build` 和 `ctest --test-dir build --output-on-failure`。`fixture_probe` 接收一份参考 CSV，检查列宽并打印数值列的统计，不求解工况。
+
+
+另有一组独立的附着对照。`response_pair/early_return.csv` 与 `late_return.csv` 的水流向正 x，速度 0.43 m/s，周期长 3 m。示踪只分粗、细两类，粗颗粒以每秒 0.24 的质量率转为细粒，流动细粉每秒 0.09 的质量率在本处被筛面捕获并静止，净损失为零。最初的固定筛面附着量为零。列 `static_reference_hold_kg_m` 是留在原筛面位置的颗粒质量线密度。`shifted_intake.csv` 给补来的取料覆盖和窗口失效时刻，达到附着上限的筛段由现场重新测过前不可视作已恢复。
