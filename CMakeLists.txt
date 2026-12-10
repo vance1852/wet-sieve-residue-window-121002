@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(FixtureIntegrity LANGUAGES CXX)
+enable_testing()
+add_executable(fixture_probe fixture_probe.cpp)
+target_compile_features(fixture_probe PRIVATE cxx_std_17)
+add_test(NAME specimen_1 COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/screen/rear_tail.csv")
+add_test(NAME specimen_2 COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/screen/entry_tail.csv")

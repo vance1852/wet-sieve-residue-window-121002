@@ -1,0 +1,4 @@
+length_m,flow_m_s,class,d_min_um,d_max_um,removed_per_s,break_to_smaller_per_s
+3,0.45,0,0,45,0.1,0
+3,0.45,1,45,115,0.18,0.16
+3,0.45,2,115,220,0.32,0.22
